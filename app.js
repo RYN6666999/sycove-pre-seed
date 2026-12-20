@@ -85,7 +85,7 @@
         '</div>' +
         '<div class="cat-stage" id="cat-stage" data-palette="' + state.palette + '">' +
           '<div class="cat-controls">' + pills + '</div>' +
-          '<img class="cat-img" id="cat-img" src="./assets/sycove-cat.jpg" alt="Sycove Pastel 3D Skull-Cat" />' +
+          '<img class="cat-img" id="cat-img" src="./assets/sycove-cat.webp" alt="Sycove Pastel 3D Skull-Cat" />' +
           '<div class="cat-ripple" id="cat-ripple"></div>' +
           '<div class="cat-hint">' + h.catHint + '</div>' +
         '</div>' +

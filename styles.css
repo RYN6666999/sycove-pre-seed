@@ -64,12 +64,12 @@ html, body {
 .topbar-inner {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: 12px 24px;
+  padding: 11px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
+  gap: 12px;
+  flex-wrap: nowrap;
 }
 
 .brand-group {
@@ -125,14 +125,14 @@ html, body {
   background: transparent;
   color: var(--mute);
   font-family: var(--font-body);
-  font-size: 13px;
-  padding: 6px 11px;
+  font-size: 12.5px;
+  padding: 5px 8px;
   border-radius: var(--radius-sm);
   cursor: pointer;
   white-space: nowrap;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   transition: color 180ms var(--ease), background 180ms var(--ease), border-color 180ms var(--ease);
 }
 
@@ -277,13 +277,13 @@ html, body {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(32px, 4.6vw, 52px);
-  line-height: 1.18;
+  font-size: clamp(28px, 3.6vw, 44px);
+  line-height: 1.2;
   margin: 0 0 16px;
   letter-spacing: -0.02em;
 }
 
-.accent { color: var(--mint); }
+.accent { color: var(--mint); white-space: nowrap; display: inline-block; }
 .accent-amber { color: var(--amber); }
 
 .hero-sub {
