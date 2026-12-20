@@ -351,7 +351,7 @@ html, body {
   width: 84%;
   height: 84%;
   object-fit: contain;
-  mix-blend-mode: lighten;
+  mix-blend-mode: normal;
   transform-origin: 50% 82%;
   transition: filter 420ms var(--ease);
   will-change: transform;
